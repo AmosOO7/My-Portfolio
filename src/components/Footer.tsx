@@ -1,37 +1,43 @@
-import linkedIn from "../assets/linkedin.png";
-import gmail from "../assets/gmail.png";
-import github from "../assets/gitHub.jpg";
-import location from "../assets/locattion.png";
 import "./Footer.css";
+
 const Footer = () => {
   return (
-    <div>
-      <div className="footerContainer">
-        <div className="location">
-          <img
-            src={location}
-            style={{ backgroundColor: "#242424", border: "#242424" }}
-          ></img>
-          <h2>Lagos, Nigeria</h2>
-        </div>
-        <div className="whiteBox"></div>
-        <div className="footerContent">
+    <footer className="footerContainer">
+      <div className="footerInner">
+        <div className="footerTop">
+          <div>
+            <p className="sectionEyebrow">Have a challenge in mind?</p>
+            <h2>Let&apos;s make something work better.</h2>
+          </div>
           <a
-            target="_blank"
-            href="https://www.linkedin.com/in/akinsiku-ayokunle-a03021177/"
+            className="footerEmail"
+            href="mailto:ayokunleakinsiku00@gmail.com"
           >
-            <img src={linkedIn}></img>
+            Get in touch <span aria-hidden="true">↗</span>
           </a>
-          <a target="_blank" href="mailto:ayokunleakinsiku00@gmail.com">
-            <img src={gmail}></img>
-          </a>
-          <a target="_blank" href="https://github.com/AmosOO7">
-            <img src={github}></img>
-          </a>
-          <p>© 2024 Ayokunle-Akinsiku. All Rights Reserved.</p>
+        </div>
+        <div className="footerBottom">
+          <span>© {new Date().getFullYear()} Ayokunle Akinsiku</span>
+          <span>Lagos, Nigeria · Open to remote</span>
+          <div className="footerSocials">
+            <a
+              href="https://github.com/AmosOO7"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+            <a
+              href="https://www.linkedin.com/in/akinsiku-ayokunle-a03021177/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              LinkedIn
+            </a>
+          </div>
         </div>
       </div>
-    </div>
+    </footer>
   );
 };
 

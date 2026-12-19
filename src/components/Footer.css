@@ -1,34 +1,89 @@
-.footerContainer{
-    margin-top: 10vh;
-    width: 100vw;
-    height: auto;
-    background-color: #242424;
-    color: #fff;
-    box-shadow: 10px -10px 50px 50px #242424;
+.footerContainer {
+  margin-top: 110px;
+  border-top: 1px solid var(--border);
+  background: #0a0f13;
 }
-.footerContent{
-    width: auto;
-    text-align: right;
-    padding-top: 15vh;
-    padding-right: 10vw;
-    font-size: 200%;
-    transition: .5s;
+
+.footerInner {
+  width: min(calc(100% - 48px), var(--content-width));
+  margin: 0 auto;
 }
-.footerContent:hover{
-    font-size: 210%;
-    transition: .5s;
+
+.footerTop {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 64px 0 52px;
 }
-.location{
-    display: flex;
+
+.footerTop .sectionEyebrow {
+  margin-bottom: 12px;
 }
-.footerContent p{
-    text-align: center;
-font-size: 50%;
+
+.footerTop h2 {
+  max-width: 580px;
+  margin-bottom: 0;
+  font-size: clamp(1.9rem, 4vw, 3rem);
+  letter-spacing: -0.06em;
+  line-height: 1.12;
 }
-.whiteBox{
-    width: 40vw;
-    height: 0vh;
-    margin-left: 50vw;
-    border-radius: 20px;
-    box-shadow: 10px 10px 500px 50px;
+
+.footerEmail {
+  flex: 0 0 auto;
+  padding-bottom: 7px;
+  border-bottom: 1px solid rgba(115, 224, 176, 0.5);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.footerEmail span {
+  margin-left: 8px;
+}
+
+.footerBottom {
+  display: flex;
+  min-height: 68px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  border-top: 1px solid var(--border);
+  color: #82909b;
+  font-size: 0.75rem;
+}
+
+.footerSocials {
+  display: flex;
+  gap: 18px;
+}
+
+.footerSocials a {
+  color: #c3ced7;
+  transition: color 180ms ease;
+}
+
+.footerSocials a:hover {
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .footerContainer {
+    margin-top: 76px;
+  }
+
+  .footerInner {
+    width: calc(100% - 36px);
+  }
+
+  .footerTop {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 48px 0 38px;
+  }
+
+  .footerBottom {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 20px 0;
+  }
 }

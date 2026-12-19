@@ -1,11 +1,123 @@
-.Scontainer{
-    text-align: center;
-    margin: 10vh 0;
+.sectionWrap {
+  width: min(calc(100% - 48px), var(--content-width));
+  margin: 0 auto;
 }
-.details{
-    width: 60vw;
-    margin: auto;
+
+.servicesSection {
+  padding-top: 104px;
 }
-.details p{
-    margin-bottom: 5vh;
+
+.sectionHeading {
+  max-width: 700px;
+  margin-bottom: 36px;
+}
+
+.sectionEyebrow {
+  margin-bottom: 12px;
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.sectionHeading h2 {
+  max-width: 650px;
+  margin-bottom: 14px;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  line-height: 1.12;
+}
+
+.sectionLead {
+  max-width: 590px;
+  margin-bottom: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.serviceCard {
+  position: relative;
+  min-width: 0;
+  padding: clamp(24px, 4vw, 38px);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(23, 33, 42, 0.9), rgba(18, 26, 33, 0.84));
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.serviceCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(115, 224, 176, 0.35);
+}
+
+.serviceNumber {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: var(--accent);
+  font-family: "Manrope", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.serviceCard h3 {
+  max-width: 420px;
+  margin-bottom: 12px;
+  font-size: clamp(1.3rem, 2.4vw, 1.7rem);
+  letter-spacing: -0.04em;
+}
+
+.serviceDescription {
+  min-height: 76px;
+  margin-bottom: 24px;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.serviceCard ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.serviceCard li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #d3dce3;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.serviceCard li span {
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .sectionWrap {
+    width: calc(100% - 36px);
+  }
+
+  .servicesSection {
+    padding-top: 76px;
+  }
+
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceDescription {
+    min-height: 0;
+  }
 }

@@ -1,14 +1,90 @@
-.skillContainer{
-    text-align: center;
+.skillsSection {
+  padding-top: 104px;
 }
-.skillContainer{
-    width: auto;
-    margin: auto;
+
+.skillGroups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
 }
-.item{
-  display: inline-block;
-  margin: 5%;
+
+.skillGroup {
+  padding: clamp(22px, 3.5vw, 32px);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
 }
-h2{
-    margin: 2vh;
+
+.skillGroup h3 {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  letter-spacing: -0.025em;
+}
+
+.skillList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skillPill {
+  padding: 8px 11px;
+  border: 1px solid rgba(215, 230, 239, 0.09);
+  border-radius: 999px;
+  background: rgba(215, 230, 239, 0.035);
+  color: #c6d1d9;
+  font-size: 0.78rem;
+}
+
+.impactStrip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin-top: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--border);
+}
+
+.impactStrip > div {
+  display: grid;
+  gap: 5px;
+  padding: 22px;
+  background: var(--surface);
+}
+
+.impactStrip strong {
+  color: var(--accent);
+  font-family: "Manrope", sans-serif;
+  font-size: 1.65rem;
+  letter-spacing: -0.06em;
+}
+
+.impactStrip span {
+  color: var(--muted);
+  font-size: 0.79rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+  .skillsSection {
+    padding-top: 76px;
+  }
+
+  .skillGroups {
+    grid-template-columns: 1fr;
+  }
+
+  .impactStrip > div {
+    padding: 16px 12px;
+  }
+
+  .impactStrip strong {
+    font-size: 1.35rem;
+  }
+
+  .impactStrip span {
+    font-size: 0.7rem;
+  }
 }

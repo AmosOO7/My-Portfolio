@@ -6,68 +6,136 @@ import ecomm from "../assets/ecomm.png";
 import cube from "../assets/cube.png";
 import ifeoma from "../assets/ifeoma.png";
 import EcommApp from "../assets/10.jpeg";
+import github from "../assets/gitHub.jpg";
+
+const projects = [
+  {
+    name: "Shifty · Employee Scheduler",
+    category: "Web · Workforce scheduling",
+    technologies: "Scheduling, rota management, team coordination",
+    link: "https://scheduleremp.netlify.app/",
+    image: "/shifty-screenshot.png",
+    description:
+      "A workforce scheduling app for planning employee shifts and keeping team rotas organized. Built to make schedules easier for managers to coordinate and employees to check.",
+  },
+  {
+    name: "Clock-In",
+    category: "Web · Time tracking",
+    technologies: "Employee clock-in experience",
+    link: "https://clock-inn.netlify.app/auth",
+    image: "/clock-inn-screenshot.png",
+    description:
+      "An employee time-tracking experience with an authentication flow, providing a straightforward starting point for staff to access clock-in tools.",
+  },
+  {
+    name: "Quazeez",
+    category: "Web · Quiz",
+    technologies: "Timed quiz experience",
+    link: "https://quazeez.netlify.app/",
+    image: "/quazeez-screenshot.png",
+    description:
+      "An assessment platform for creating quiz experiences, sharing participant links, and reviewing results from one workspace.",
+  },
+  {
+    name: "Rosewood Legal Feedback",
+    category: "Web · Client feedback",
+    technologies: "WordPress, client feedback",
+    link: "https://feedback-rwl.netlify.app/",
+    image: "/feedback-rwl-screenshot.png",
+    description:
+      "A client feedback platform built for Rosewood Legal to provide a clear, dedicated way for clients to share feedback with the firm.",
+  },
+  {
+    name: "Bitcoin Dev Kit",
+    category: "Open source · Rust",
+    technologies: "Rust, Bitcoin Dev Kit, Cargo",
+    link: "https://github.com/bitcoindevkit/bdk_wallet",
+    image: github,
+    description:
+      "Contributed fixes to descriptor macro panic cases and wallet-name checksum behavior, added regression coverage, worked on the bdk-cli descriptor generator, and reviewed changes across the BDK ecosystem.",
+  },
+  {
+    name: "Mobile shopping app",
+    category: "Mobile · E-commerce",
+    technologies: "React Native, TypeScript, Expo, Firebase, Clerk",
+    link: "https://github.com/AmosOO7/ShoppingApp",
+    image: EcommApp,
+    description:
+      "A mobile shopping experience with authentication, Firebase-backed data, and a smooth checkout-oriented interface. Includes image handling, form management, and date formatting.",
+  },
+  {
+    name: "Ifeoma Uchefunah",
+    category: "Web · Portfolio",
+    technologies: "React, TypeScript, JavaScript, CSS",
+    link: "https://ifeoma-uchefunah.netlify.app/",
+    image: ifeoma,
+    description:
+      "A personal portfolio website designed to present professional work, skills, and background in a clear, polished format.",
+  },
+  {
+    name: "Cubes & Squares",
+    category: "Web · Game",
+    technologies: "React, JavaScript, HTML, CSS",
+    link: "https://cubessquares.netlify.app/",
+    image: cube,
+    description:
+      "A fast-paced arcade game where players dodge falling obstacles as the action speeds up, testing reflexes and precision.",
+  },
+  {
+    name: "Commerca",
+    category: "Web · E-commerce concept",
+    technologies: "React, JavaScript, HTML, CSS",
+    link: "https://commerca.netlify.app",
+    image: ecom,
+    description:
+      "An e-commerce storefront concept focused on clean product presentation and a straightforward shopping experience.",
+  },
+  {
+    name: "Math learning game",
+    category: "Web · Education",
+    technologies: "JavaScript, HTML, CSS",
+    link: "https://nostalgic-gates-9b466c.netlify.app/thegame",
+    image: cal,
+    description:
+      "An interactive game that makes practicing core maths skills more engaging through approachable, game-based activities.",
+  },
+  {
+    name: "Device marketplace",
+    category: "Web · E-commerce",
+    technologies: "JavaScript, HTML, CSS",
+    link: "https://nostalgic-gates-9b466c.netlify.app/saes",
+    image: ecomm,
+    description:
+      "A product-focused storefront for mobile phones, laptops, and accessories, with an emphasis on clear product information.",
+  },
+  {
+    name: "Image discovery",
+    category: "Web · Media",
+    technologies: "JavaScript, HTML, CSS",
+    link: "https://nostalgic-gates-9b466c.netlify.app/lo",
+    image: pic,
+    description:
+      "A simple image discovery and download experience designed to make browsing visual content easy and accessible.",
+  },
+];
+
 const Project = () => {
   return (
-    <div>
-      <Projects
-        number="1"
-        box="60vw"
-        tech="React-Native, TypeScript, JavaScript, Clerk, Tailwind Css, React Navigation, icons expo, firebase, formik, picker, image picker, momentjs"
-        link="https://github.com/AmosOO7/ShoppingApp"
-        image={EcommApp}
-        content="E-Commerce App is a modern mobile shopping platform built with React Native and Expo. It features secure user authentication with Clerk, real-time data management via Firebase, and smooth navigation using React Navigation. The app's responsive design is powered by Tailwind CSS, with additional functionality for image handling (Image Picker), form management (Formik), and date formatting (Moment.js). Enhanced with Expo Icons and custom pickers, it offers a seamless and intuitive online shopping experience."
-      />
-      <Projects
-        number="2"
-        box="30vw"
-        tech="React, HTML, CSS, TypeScript, JavaScript"
-        link="https://ifeoma-uchefunah.netlify.app/"
-        image={ifeoma}
-        content="A portfolio website serves as a digital showcase of an individual’s skills, work, and achievements. It is often used by professionals like designers, developers, photographers, writers, and other creatives to present their expertise, attract clients, or secure job opportunities.
-
-"
-      />
-      <Projects
-        number="3"
-        box="10vw"
-        tech="React, HTML, CSS, TypeScript, JavaScript"
-        link="https://cubessquares.netlify.app/"
-        image={cube}
-        content="Cubessquares is a fast-paced arcade game where players control a character that must evade falling cubes for as long as possible. The longer the player survives, the more challenging the game becomes, with increasing cube speed and density. The game tests reflexes, strategy, and precision."
-      />
-      <Projects
-        number="4"
-        box="50vw"
-        tech="React, HTML, CSS, TypeScript, JavaScript"
-        link="https://commerca.netlify.app"
-        image={ecom}
-        content="The mockup showcases a sleek, modern, and user-friendly design for an e-commerce platform. The goal is to provide a seamless shopping experience, emphasizing aesthetics, usability, and functionality. The mockup is tailored to reflect the branding of the business and highlights features that drive conversions and user engagement."
-      />
-      <Projects
-        tech="HTML, CSS, JavaScript"
-        number="5"
-        box="20vw"
-        link="https://nostalgic-gates-9b466c.netlify.app/thegame"
-        image={cal}
-        content="The game is designed to make learning and practicing math fun and interactive. It helps players, especially children and students, improve their math skills, such as addition, subtraction, multiplication, and division, as well as number recognition and sequencing. The game combines engaging visuals, sound effects, and gamified elements to encourage continuous learning."
-      />
-      <Projects
-        tech="HTML, CSS, JavaScript"
-        number="6"
-        box="1vw"
-        link="https://nostalgic-gates-9b466c.netlify.app/saes"
-        image={ecomm}
-        content="The website is designed to sell mobile phones, laptops, and related accessories. It combines sleek, modern design with a focus on showcasing product features and specifications, catering to both tech-savvy shoppers and casual buyers. The platform emphasizes ease of navigation, detailed product information, and trust-building elements like customer reviews and secure payment options."
-      />
-      <Projects
-        tech="HTML, CSS, JavaScript"
-        number="7"
-        box="60vw"
-        link="https://nostalgic-gates-9b466c.netlify.app/lo"
-        image={pic}
-        content="The website is designed to provide users with a platform for discovering and downloading high-quality images. It caters to a diverse audience, including graphic designers, photographers, marketers, and casual users. The platform emphasizes ease of use, fast downloads, and a well-organized library of photos across various categories."
-      />
-    </div>
+    <main className="projectsPage sectionWrap">
+      <header className="projectsIntro">
+        <p className="sectionEyebrow">Selected work</p>
+        <h1>Projects &amp; contributions.</h1>
+        <p className="sectionLead">
+          A mix of open-source collaboration and products built to solve
+          practical problems.
+        </p>
+      </header>
+      <div className="projectGrid">
+        {projects.map((project, index) => (
+          <Projects key={project.name} number={index + 1} {...project} />
+        ))}
+      </div>
+    </main>
   );
 };
 
